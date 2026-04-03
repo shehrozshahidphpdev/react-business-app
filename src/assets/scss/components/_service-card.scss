@@ -1,0 +1,27 @@
+@use '../util/' as u;
+
+.card {
+  padding-inline: u.rem(32);
+  padding-block: u.rem(32);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  height: auto;
+
+  &__icon {
+    margin-block-end: u.rem(44);
+  }
+
+  &__title {
+    font-weight: 800;
+    font-size: var(--f-md);
+    margin-block-end: u.rem(27);
+    flex-grow: 1;
+  }
+
+  &__description {
+    flex-grow: 1;
+    height:u.rem(200);
+  }
+}

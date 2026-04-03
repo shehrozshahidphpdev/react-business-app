@@ -1,0 +1,76 @@
+@use '../util' as u;
+
+.header {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  top: 0;
+  width: calc(100% - u.rem(44));
+  margin-inline: u.rem(22);
+  margin-block-start: u.rem(22);
+  color: var(--white);
+  font-weight: 800;
+
+
+
+  .branding__icon {
+    width: min(u.rem(270), 50%);
+    height: auto;
+    display: inline-block;
+  }
+
+  .bell-icon {
+    position: relative;
+  }
+
+  .notification-badge {
+    position: absolute;
+    top: -16px;
+    right: -22px;
+    width: u.rem(22);
+    height: u.rem(15);
+    background-color: var(--sky);
+    font-weight: 800;
+    font-size: var(--f-xxs);
+    border-radius: u.rem(14);
+    padding-inline: u.rem(15);
+    padding-block: u.rem(10);
+  }
+
+  .navigation {
+    display: flex;
+    align-items: center;
+    display: none;
+  }
+
+  //  @media  (max-width: u.rem(1240)) {
+  //     .navigation {
+  //       position: fixed;
+  //       top: 0;
+  //       right: 0;
+  //       height: 100vh;
+  //       width: calc(100% - 20%);
+  //       background-color: var(--white);
+  //       z-index: 100000;
+  //     }
+
+  //     &__links {
+  //       flex-direction: column;
+  //     }
+  //   }
+
+  &__links {
+    display: flex;
+    gap: u.rem(46);
+    align-items: center;
+  }
+
+
+  &__link {
+    transition: color 0.3s ease;
+    &:hover {
+      color: var(--red);
+    }
+  }
+
+}

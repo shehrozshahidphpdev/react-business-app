@@ -1,0 +1,51 @@
+@use '../util/' as u;
+
+.cta {
+
+  .wrapper {
+    max-width: u.rem(1000);
+  }
+  background-image: 
+  url('/assets/imgs/cta-fill.png'),
+  url('/assets/imgs/cta.png');
+  background-size: cover;
+
+  padding-block: min(u.rem(112), 20%);
+  padding-inline: min(u.rem(435), 5%);
+  text-align: center;
+  color: var(--white);
+
+  &__eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 10%;
+    font-weight: 700;
+    font-size: var(--f-xxs);
+    margin-block-end: u.rem(10);
+  }
+
+  &__headline {
+    font-size: var(--f-l);
+    font-weight: 700;
+    margin-block-end: u.rem(10);
+  }
+
+  &__description {
+    margin-block-end: u.rem(38);
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: u.rem(33);
+    justify-content: center;
+
+    @media (max-width: u.rem(768)) {
+      flex-direction: column;
+    }
+
+    .seperate {
+      font-size: var(--f-l);
+      font-weight: 700;
+    }
+  }
+}
