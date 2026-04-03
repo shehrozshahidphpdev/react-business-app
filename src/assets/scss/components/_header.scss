@@ -39,25 +39,9 @@
 
   .navigation {
     display: flex;
-    align-items: center;
-    display: none;
+    // align-items: center;
+    // display: none;
   }
-
-  //  @media  (max-width: u.rem(1240)) {
-  //     .navigation {
-  //       position: fixed;
-  //       top: 0;
-  //       right: 0;
-  //       height: 100vh;
-  //       width: calc(100% - 20%);
-  //       background-color: var(--white);
-  //       z-index: 100000;
-  //     }
-
-  //     &__links {
-  //       flex-direction: column;
-  //     }
-  //   }
 
   &__links {
     display: flex;

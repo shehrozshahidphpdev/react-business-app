@@ -154,8 +154,6 @@ li {
 }
 .header .navigation {
   display: flex;
-  align-items: center;
-  display: none;
 }
 .header__links {
   display: flex;
@@ -573,7 +571,7 @@ footer .bottom .copyrights .copy-right-text::before {
 
 .policy {
   padding-block: min(6.875rem, 10%);
-  padding-inline: min(21.875rem, 5%);
+  padding-inline: clamp(1rem, 5%, 21.875rem);
   text-align: center;
 }
 .policy__eyebrow {
@@ -596,9 +594,10 @@ footer .bottom .copyrights .copy-right-text::before {
 .policy__row .card {
   background-color: #f1faff;
   border: 1px solid #cce9f9;
-  padding-block-start: 3.125rem;
+  padding-block: 3.125rem;
   padding-inline: 1.5625rem;
   box-shadow: none;
+  height: max-content !important;
 }
 .policy__row .card__icon {
   margin-block-end: 2.8125rem;

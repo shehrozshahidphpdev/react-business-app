@@ -2,7 +2,7 @@
 
 .policy {
   padding-block: min(u.rem(110), 10%);
-  padding-inline: min(u.rem(350), 5%);
+  padding-inline: clamp(u.rem(16), 5%, u.rem(350)); // ✅ Fix this line
   text-align: center;
   &__eyebrow {
     text-transform: uppercase;
@@ -26,9 +26,10 @@
     .card {
       background-color: #f1faff;
       border: 1px solid #cce9f9;
-      padding-block-start: u.rem(50);
+      padding-block: u.rem(50);
       padding-inline: u.rem(25);
       box-shadow: none;
+      height: max-content !important;
 
       &__icon {
         margin-block-end: u.rem(45);
